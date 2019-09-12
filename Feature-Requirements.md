@@ -18,6 +18,7 @@ These are simple things that may vary by cell.
 
 1. MergeCells
 1. Freeze panes
+2. Footers 
 1. Borders, LineStyle, Weight
 1. FormatConditions (for alternate row shading, for example) 
 1. StopIfTrue
